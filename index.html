@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Barcos para Papá">
+<meta property="og:description" content="Cinco barcos de 7,5 a 9 m con fotos, precios y servicio en Almería">
+<meta property="og:image" content="img/alma-1.jpg">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Barcos para Papá</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Dirección: cuaderno de compra de una revista náutica. Azul marino + blanco de vela + rojo de bandera de señales.
+   Titulares en serif editorial (Newsreader), datos en condensada tipo instrumento (Barlow Semi Condensed),
+   texto en Source Sans 3 a 17px. Fotos a sangre en móvil; cada ficha se abre con un gran numeral. */
+:root{
+  --bg:#f2f4f5; --surface:#ffffff; --ink:#0f1d2b; --ink-2:#34424f; --muted:#5b6974; --line:#d3dae0; --rule:#0f1d2b;
+  --navy:#112d45; --accent-on-navy:#ff9a80; --on-navy:#ffffff; --on-navy-2:#c9d8e4;
+  --accent:#c4321c; --sea:#0b5c7c;
+  --ok:#17703d; --ok-bg:#e1f0e6; --warn:#875600; --warn-bg:#f7ecd2; --no:#ad271b; --no-bg:#f8e2df;
+  --stage:#0c1822; --chip-bg:rgba(255,255,255,.94); --chip-ink:#0f1d2b; --lb-bg:#05090d;
+  --focus:#c4321c;
+  --f-display:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-label:"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --gutter-l:max(16px,env(safe-area-inset-left,0px));
+  --gutter-r:max(16px,env(safe-area-inset-right,0px));
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0a131b; --surface:#101c27; --ink:#e9eef2; --ink-2:#c4cdd5; --muted:#93a3b0; --line:#243545; --rule:#c4cdd5;
+  --navy:#15324b; --accent-on-navy:#ff9a80; --on-navy:#ffffff; --on-navy-2:#c9d8e4;
+  --accent:#ff7d62; --sea:#6cc2df;
+  --ok:#72d49c; --ok-bg:#11301f; --warn:#f1bb55; --warn-bg:#33270d; --no:#ff8c80; --no-bg:#3a1714;
+  --stage:#050b10; --chip-bg:rgba(16,28,39,.9); --chip-ink:#e9eef2; --lb-bg:#03070b;
+  --focus:#ff7d62; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a131b; --surface:#101c27; --ink:#e9eef2; --ink-2:#c4cdd5; --muted:#93a3b0; --line:#243545; --rule:#c4cdd5;
+  --navy:#15324b; --accent-on-navy:#ff9a80; --on-navy:#ffffff; --on-navy-2:#c9d8e4;
+  --accent:#ff7d62; --sea:#6cc2df;
+  --ok:#72d49c; --ok-bg:#11301f; --warn:#f1bb55; --warn-bg:#33270d; --no:#ff8c80; --no-bg:#3a1714;
+  --stage:#050b10; --chip-bg:rgba(16,28,39,.9); --chip-ink:#e9eef2; --lb-bg:#03070b;
+  --focus:#ff7d62; color-scheme:dark}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+h1,h2,h3{margin:0;font-family:var(--f-display);font-weight:600;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0}
+a{color:var(--sea);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.label{font:600 14px/1.2 var(--f-label);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.nw{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Contenedor exterior con márgenes seguros */
+.page{padding-left:var(--gutter-l);padding-right:var(--gutter-r);padding-bottom:max(40px,env(safe-area-inset-bottom,0px))}
+.col{max-width:1120px;margin:0 auto}
+.bleed{margin-left:calc(-1*var(--gutter-l));margin-right:calc(-1*var(--gutter-r))}
+
+/* ---------- Portada ---------- */
+.hero{position:relative;height:clamp(400px,64svh,580px);overflow:hidden;background:var(--stage);color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(4,12,20,.62) 0%,rgba(4,12,20,0) 26%,rgba(4,12,20,0) 44%,rgba(4,12,20,.86) 100%)}
+.hero-in{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:space-between;
+  padding:calc(18px + env(safe-area-inset-top,0px)) var(--gutter-r) 22px var(--gutter-l)}
+.mast{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:600 14px/1 var(--f-label);letter-spacing:.14em;text-transform:uppercase}
+.mast b{font-weight:700}
+.mast span{opacity:.85}
+.hero .kicker{font:600 15px/1.2 var(--f-label);letter-spacing:.1em;text-transform:uppercase;color:#ffd7cc;margin-bottom:10px}
+.hero h1{font-size:clamp(40px,11.5vw,76px);font-weight:500;line-height:.98;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;font-weight:400}
+.hero .lede{margin-top:14px;font-size:18px;line-height:1.45;color:#e4edf3;max-width:34ch}
+.credit{margin-top:14px;font:500 13px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+
+/* ---------- Encargo + recomendación ---------- */
+.intro{display:grid;gap:28px;margin-top:32px}
+.brief h2{font-size:28px;margin:6px 0 14px}
+.brief dl{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:2px solid var(--rule)}
+.brief dl>div{padding:11px 0 12px;border-bottom:1px solid var(--line)}
+.brief dl>div:nth-child(odd){padding-right:12px}
+.brief dl>div:nth-child(even){padding-left:12px;border-left:1px solid var(--line)}
+.brief dt{font:600 13px/1.2 var(--f-label);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.brief dd{margin:3px 0 0;font-weight:600;font-size:17px;line-height:1.3}
+.pick{background:var(--navy);color:var(--on-navy);display:grid;grid-template-columns:1fr;overflow:hidden;border-radius:4px}
+.pick img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.pick-in{padding:20px 20px 22px}
+.pick .label{color:var(--on-navy-2)}
+.pick h2{font-size:30px;margin:8px 0 10px;font-weight:500}
+.pick h2 em{font-style:italic}
+.pick p{color:var(--on-navy-2);font-size:17px}
+.pick p strong{color:var(--on-navy);font-weight:600}
+.pick a{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--on-navy);font:600 16px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:4px}
+
+/* ---------- Índice ---------- */
+.index{margin-top:48px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:2px solid var(--rule);padding-top:12px;margin-bottom:6px}
+.sec-head h2{font-size:30px}
+.sec-head .label{flex:none}
+.index ol{list-style:none;margin:0;padding:0}
+.index li{border-bottom:1px solid var(--line)}
+.index a{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center;padding:12px 0;color:inherit;text-decoration:none}
+.index img{width:96px;height:72px;object-fit:cover;border-radius:3px;background:var(--stage)}
+.index .n{font:italic 500 15px/1 var(--f-display);color:var(--accent)}
+.index .nm{display:block;font:600 19px/1.15 var(--f-display);margin-top:3px}
+.index .pr{display:block;font:600 16px/1.2 var(--f-label);letter-spacing:.02em;margin-top:5px;font-variant-numeric:tabular-nums}
+.index .st{display:flex;align-items:center;gap:5px;margin-top:5px;font:600 14px/1.15 var(--f-label);letter-spacing:.03em}
+.index .go{font-size:22px;color:var(--muted);line-height:1}
+.hint{display:flex;gap:10px;align-items:center;margin-top:16px;color:var(--muted);font-size:16px}
+.hint svg{flex:none;width:22px;height:22px}
+
+/* Indicadores de servicio: icono + palabra + color (nunca solo color) */
+.ico{width:18px;height:18px;flex:none}
+.s-ok{color:var(--ok)} .s-warn{color:var(--warn)} .s-no{color:var(--no)}
+
+/* ---------- Fichas ---------- */
+.boats{margin-top:56px;display:grid;gap:64px}
+.boat{scroll-margin-top:16px}
+.boat-head{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:end;border-top:2px solid var(--rule);padding-top:14px;margin-bottom:16px}
+.num{font:italic 400 64px/.8 var(--f-display);color:var(--accent);letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.boat-head .kicker{font:600 14px/1.2 var(--f-label);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.boat-head h2{font-size:clamp(28px,7.6vw,44px);margin-top:4px}
+.boat-head .origin{grid-column:1/-1;color:var(--muted);font-size:16px;margin-top:6px}
+.badge{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--surface);font:700 13px/1 var(--f-label);letter-spacing:.1em;text-transform:uppercase;padding:6px 9px 5px;border-radius:2px;margin-left:8px;vertical-align:3px}
+
+.frame{position:relative;background:var(--stage)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;border:0;padding:0;margin:0;background:none;cursor:zoom-in;position:relative}
+.slide img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.slide:focus-visible{outline:3px solid var(--focus);outline-offset:-3px;border-radius:0}
+.count{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:6px;background:rgba(5,12,18,.66);color:#fff;font:600 15px/1 var(--f-label);letter-spacing:.06em;padding:7px 10px 6px;border-radius:999px;pointer-events:none;font-variant-numeric:tabular-nums}
+.count svg{width:15px;height:15px}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:var(--chip-bg);color:var(--chip-ink);display:none;place-items:center;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.arrow svg{width:22px;height:22px}
+.arrow.prev{left:12px} .arrow.next{right:12px}
+.arrow:disabled{opacity:0;pointer-events:none}
+@media (hover:hover) and (pointer:fine){.arrow{display:grid}}
+.dots{display:flex;justify-content:center;gap:7px;padding:12px 0 0}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .2s,transform .2s}
+.dots i.on{background:var(--ink);transform:scale(1.15)}
+
+.info{display:grid;gap:22px;margin-top:20px}
+.price{display:grid;gap:4px}
+.price .big{font:500 clamp(34px,9.5vw,46px)/1 var(--f-display);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+.price .note{font-size:16px;color:var(--ink-2);max-width:44ch}
+.specs{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:1px solid var(--line)}
+.specs>div{padding:10px 0 11px;border-bottom:1px solid var(--line)}
+.specs>div:nth-child(odd){padding-right:12px}
+.specs>div:nth-child(even){padding-left:12px;border-left:1px solid var(--line)}
+.specs dt{font:600 13px/1.2 var(--f-label);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.specs dd{margin:3px 0 0;font-weight:600;font-size:17px;line-height:1.3;font-variant-numeric:tabular-nums}
+.svc{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:14px 16px;border-radius:4px}
+.svc.ok{background:var(--ok-bg)} .svc.warn{background:var(--warn-bg)} .svc.no{background:var(--no-bg)}
+.svc .ico{width:30px;height:30px;margin-top:1px}
+.svc.ok .ico,.svc.ok .verdict{color:var(--ok)}
+.svc.warn .ico,.svc.warn .verdict{color:var(--warn)}
+.svc.no .ico,.svc.no .verdict{color:var(--no)}
+.svc .label{color:var(--ink-2);font-size:13px}
+.svc .verdict{display:block;font:700 20px/1.15 var(--f-label);letter-spacing:.02em;margin:2px 0 4px}
+.svc p{font-size:16px;line-height:1.5;color:var(--ink)}
+.why{font:400 20px/1.5 var(--f-display);color:var(--ink);max-width:40ch}
+.pc{display:grid;grid-template-columns:1fr;gap:18px}
+.pc h3{font:700 14px/1.2 var(--f-label);letter-spacing:.1em;text-transform:uppercase;padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.pc ul{list-style:none;margin:0;padding:0}
+.pc li{position:relative;padding:7px 0 7px 28px;font-size:17px;line-height:1.4}
+.pc li::before{position:absolute;left:0;top:6px;width:20px;text-align:center;font:700 20px/1.2 var(--f-label)}
+.pc .pro h3,.pc .pro li::before{color:var(--ok)}
+.pc .con h3,.pc .con li::before{color:var(--no)}
+.pc .pro li::before{content:"+"}
+.pc .con li::before{content:"\2212"}
+.more{justify-self:start;display:inline-flex;align-items:center;gap:8px;font:600 16px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:2px solid var(--accent);padding:10px 0 6px}
+.more svg{width:16px;height:16px}
+
+/* ---------- Comparativa ---------- */
+.block{margin-top:72px}
+.block .intro-p{color:var(--ink-2);margin:6px 0 16px;max-width:60ch}
+.cmp{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.cmp th,.cmp td{text-align:left;vertical-align:top}
+.cmp thead th{font:600 13px/1.2 var(--f-label);letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding:10px 12px;border-bottom:2px solid var(--rule)}
+.cmp tbody th{font:600 19px/1.2 var(--f-display)}
+.cmp tbody th .n{font:italic 500 15px/1 var(--f-display);color:var(--accent);margin-right:6px}
+.cmp td,.cmp tbody th{padding:14px 12px;border-bottom:1px solid var(--line)}
+.cmp .st{display:inline-flex;align-items:center;gap:6px;font:600 16px/1.2 var(--f-label);letter-spacing:.02em}
+.cmp .pr{font-weight:600}
+@media (max-width:719px){
+  .cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .cmp,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block}
+  .cmp tr{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;padding:14px 0 6px;border-top:1px solid var(--line)}
+  .cmp tbody tr:first-child{border-top:2px solid var(--rule)}
+  .cmp tbody th{grid-column:1/-1;padding:0 0 8px;border:0;font-size:21px}
+  .cmp td{padding:6px 0 8px;border:0}
+  .cmp td::before{content:attr(data-l);display:block;font:600 12px/1.2 var(--f-label);letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .cmp td.wide{grid-column:1/-1}
+}
+
+.over{display:grid;gap:0;margin-top:4px}
+.over article{padding:18px 0;border-bottom:1px solid var(--line)}
+.over article:first-child{border-top:2px solid var(--rule)}
+.over h3{font-size:23px}
+.over .meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin:6px 0 8px;font:600 16px/1.2 var(--f-label);letter-spacing:.03em;color:var(--muted)}
+.over .meta strong{font:500 26px/1 var(--f-display);color:var(--accent);letter-spacing:-.01em}
+.over p{color:var(--ink-2);max-width:62ch}
+.over p strong{color:var(--accent);font-weight:700;white-space:nowrap}
+
+.tels{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:10px}
+.telrow{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.tel{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 18px 0 14px;margin:0;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font:700 19px/1 var(--f-label);letter-spacing:.04em;font-variant-numeric:tabular-nums;-webkit-user-select:text;user-select:text}
+a.tel .ico{width:20px;height:20px}
+.copy{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--muted);background:transparent;color:var(--ink);font:600 14px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.todo{margin-top:56px;background:var(--navy);color:var(--on-navy);border-radius:4px;padding:24px 20px 26px}
+.todo .label{color:var(--on-navy-2)}
+.todo h2{font-size:30px;font-weight:500;margin:6px 0 14px}
+.todo ol{margin:0;padding:0;list-style:none;counter-reset:t;display:grid;gap:18px}
+.todo li{counter-increment:t;display:grid;grid-template-columns:34px 1fr;gap:0 10px}
+.todo li::before{content:counter(t);font:italic 500 30px/1 var(--f-display);color:var(--accent-on-navy)}
+.todo li>*{grid-column:2}
+.todo li p{color:var(--on-navy-2);font-size:17px;line-height:1.5}
+.todo .telrow{margin-top:10px}
+.todo a.tel{background:var(--on-navy);color:var(--navy)}
+.todo .copy{color:var(--on-navy);border-color:rgba(255,255,255,.5)}
+.bye{margin-top:64px;font:italic 400 24px/1.4 var(--f-display);color:var(--ink);max-width:30ch}
+.over .meta strong.neutral{color:var(--ink)}
+.gnote{font-size:15px;line-height:1.45;color:var(--muted);margin-top:10px;max-width:60ch}
+.pick-cap{margin-top:16px;font:500 13px/1.2 var(--f-label);letter-spacing:.06em;text-transform:uppercase;color:var(--on-navy-2)}
+.notice{display:grid;grid-template-columns:auto 1fr;gap:12px;margin-top:20px;padding:14px 16px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink-2);font-size:16px;line-height:1.5;max-width:80ch}
+.notice .ico{color:var(--warn);width:24px;height:24px;margin-top:1px}
+.notice strong{color:var(--ink)}
+.foot{margin-top:72px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;line-height:1.55;display:grid;gap:10px;max-width:72ch}
+.foot .label{font-size:13px}
+
+/* Botón flotante para volver al índice */
+.toidx{position:fixed;z-index:20;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:6px;
+  background:var(--ink);color:var(--bg);text-decoration:none;font:700 15px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;padding:13px 16px 12px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s}
+.toidx.show{opacity:1;transform:none;pointer-events:auto}
+.toidx svg{width:16px;height:16px}
+
+/* ---------- Visor a pantalla completa ---------- */
+.lb{position:fixed;inset:0;z-index:100;background:var(--lb-bg);color:#fff;display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);
+  padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.lb[hidden]{display:none}
+.lb-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 16px}
+.lb-title{font:600 18px/1.2 var(--f-display);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-close{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font:700 16px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.lb-close svg{width:18px;height:18px}
+.lb-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-slide{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;margin:0}
+.lb-slide img{width:100%;height:100%;object-fit:contain}
+.lb-bar{display:grid;grid-template-columns:56px 1fr 56px;align-items:center;gap:12px;padding:10px 12px 14px}
+.lb-nav{width:56px;height:56px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;cursor:pointer}
+.lb-nav svg{width:24px;height:24px}
+.lb-nav:disabled{opacity:.25;cursor:default}
+.lb-mid{text-align:center;min-width:0}
+.lb-count{font:700 17px/1 var(--f-label);letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.lb-cap{margin-top:6px;font-size:15px;line-height:1.3;color:rgba(255,255,255,.78);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lb :focus-visible{outline-color:#fff}
+
+/* ---------- Tablet y escritorio ---------- */
+@media (min-width:560px){
+  .pc{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media (min-width:720px){
+  .bleed{margin-left:0;margin-right:0}
+  .hero{margin-top:16px;border-radius:4px;height:clamp(420px,62svh,600px)}
+  .hero-in{padding:28px 32px 32px}
+  .hero::after{background:linear-gradient(180deg,rgba(4,12,20,.55) 0%,rgba(4,12,20,0) 22%),
+    linear-gradient(90deg,rgba(4,12,20,.82) 0%,rgba(4,12,20,.45) 45%,rgba(4,12,20,0) 75%)}
+  .hero h1{font-size:clamp(52px,6.4vw,72px);max-width:11ch}
+  .brief dl{grid-template-columns:repeat(3,1fr)}
+  .brief dl>div{padding:11px 12px 12px!important;border-left:1px solid var(--line)}
+  .brief dl>div:nth-child(3n+1){border-left:0;padding-left:0!important}
+  .frame{border-radius:4px;overflow:hidden}
+}
+@media (min-width:960px){
+  body{font-size:18px}
+  .intro{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+  .brief dl{grid-template-columns:1fr 1fr}
+  .brief dl>div{border-left:0;padding:11px 12px 12px 0!important}
+  .brief dl>div:nth-child(even){border-left:1px solid var(--line);padding-left:12px!important}
+  .pick{grid-template-columns:1fr 1fr;align-items:stretch}
+  .pick img{height:100%;aspect-ratio:auto}
+  .pick-in{padding:26px 26px 28px;align-self:center}
+  .index ol{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;border-bottom:0}
+  .index li{border-bottom:0}
+  .index a{grid-template-columns:1fr;gap:10px;padding:14px 0 0}
+  .index img{width:100%;height:auto;aspect-ratio:4/3}
+  .index .go{display:none}
+  .boat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 40px;align-items:start}
+  .boat-head{grid-column:1/-1}
+  .gallery{position:sticky;top:20px}
+  .over{grid-template-columns:repeat(3,1fr);gap:0 40px}
+  .over article{border-top:2px solid var(--rule)}
+  .info{margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.4l3.2 3.2L17 8.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 2.8L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-no" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.3 8.3l7.4 7.4M15.7 8.3l-7.4 7.4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h3l1.5 4.2-2 1.4a11.5 11.5 0 0 0 5.8 5.8l1.4-2 4.2 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-photos" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="10" r="1.8" fill="currentColor"/><path d="M4 17l5-4.5 3.5 3 3-2.5L20 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-swipe" viewBox="0 0 24 24"><path d="M3 7h13M12 3l4 4-4 4M21 17H8M12 13l-4 4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="page">
+<div class="col">
+
+  <header class="hero bleed">
+    <img src="img/alma-1.jpg" alt="Lancha blanca con techo rígido en un mar en calma al atardecer, con el cielo rosa y naranja" fetchpriority="high">
+    <div class="hero-in">
+      <div class="mast"><b>Para Papá</b><span>Diciembre 2026</span></div>
+      <div>
+        <p class="kicker">Cinco candidatos · hasta 175.000 €</p>
+        <h1>Barcos de <em>7,5 a 9</em> metros</h1>
+        <p class="lede">Los cinco que mejor encajan con lo que pediste: fotos, precio y dónde se arreglan en Almería.</p>
+        <p class="credit">En portada: Capelli Alma 27, el que me mandaste</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro" aria-label="Lo que buscas y mi recomendación">
+    <div class="brief">
+      <p class="label">El encargo</p>
+      <h2>Lo que me dijiste que querías</h2>
+      <dl>
+        <div><dt>Eslora</dt><dd>7,5–9 m</dd></div>
+        <div><dt>Tipo</dt><dd>Walkaround o proa abierta</dd></div>
+        <div><dt>Motor</dt><dd>Fueraborda</dd></div>
+        <div><dt>Techo</dt><dd>Rígido</dd></div>
+        <div><dt>Posventa</dt><dd>En Almería</dd></div>
+        <div><dt>Presupuesto</dt><dd>Máx. 175.000 € con IVA</dd></div>
+      </dl>
+    </div>
+
+    <aside class="pick">
+      <img src="img/flyer-3.jpg" alt="Beneteau Flyer 8 SUNdeck de costado, con su T-top (foto de la versión estándar)">
+      <div class="pick-in">
+        <p class="label">Mi recomendación</p>
+        <h2>Beneteau Flyer 8 SUNdeck <em><span class="nw">Pilot Edition</span></em></h2>
+        <p><strong>Trae el techo de serie, cuesta unos 130.000 € y el concesionario oficial está en Almería.</strong> Si quieres el más bonito y te da igual ir a Marbella para el taller, el Saxdor 270 GTO (el nº 2).</p>
+        <a href="#flyer">Ver su ficha <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+        <p class="pick-cap">Foto: Flyer 8 SUNdeck, versión estándar</p>
+      </div>
+    </aside>
+  </section>
+
+  <nav class="index" id="indice" aria-labelledby="idx-h">
+    <div class="sec-head"><h2 id="idx-h">Los cinco, de un vistazo</h2><span class="label">Toca para ir</span></div>
+    <ol>
+      <li><a href="#flyer">
+        <img src="img/flyer-1.jpg" alt="" loading="lazy">
+        <span><span class="n">Nº 1</span><span class="nm">Beneteau Flyer 8 SUNdeck <span class="nw">Pilot Edition</span></span><span class="pr">≈ 125.000–135.000 €</span>
+        <span class="st s-ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>Servicio en Níjar</span></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="#saxdor">
+        <img src="img/saxdor-1.jpg" alt="" loading="lazy">
+        <span><span class="n">Nº 2</span><span class="nm">Saxdor 270 GTO con SkyTop</span><span class="pr">≈ 169.000 €</span>
+        <span class="st s-warn"><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg>Servicio lejos: Marbella</span></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="#activ">
+        <img src="img/q905-1.jpg" alt="" loading="lazy">
+        <span><span class="n">Nº 3</span><span class="nm">Quicksilver Activ 905 Weekend</span><span class="pr">≈ 172.000 €</span>
+        <span class="st s-ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>Servicio en Almería</span></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="#alma">
+        <img src="img/alma-1.jpg" alt="" loading="lazy">
+        <span><span class="n">Nº 4</span><span class="nm">Capelli Alma 27</span><span class="pr">≈ 165.000 €</span>
+        <span class="st s-no"><svg class="ico" aria-hidden="true"><use href="#i-no"/></svg>Sin servicio cerca</span></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="#camarat">
+        <img src="img/camarat-1.jpg" alt="" loading="lazy">
+        <span><span class="n">Nº 5</span><span class="nm">Jeanneau Cap Camarat <span class="nw">7.5 WA</span></span><span class="pr">≈ 105.000–125.000 €</span>
+        <span class="st s-ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>Servicio en Aguadulce</span></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+    </ol>
+    <p class="hint"><svg aria-hidden="true"><use href="#i-swipe"/></svg>En cada ficha, desliza las fotos con el dedo y tócalas para verlas en grande.</p>
+  </nav>
+
+  <div class="boats">
+
+    <!-- 1 · Flyer 8 Pilot Edition -->
+    <article class="boat" id="flyer" aria-labelledby="h-flyer">
+      <header class="boat-head">
+        <span class="num" aria-hidden="true">01</span>
+        <div><p class="kicker">El más equilibrado <span class="badge">Mi favorito</span></p><h2 id="h-flyer">Beneteau Flyer 8 SUNdeck <span class="nw">Pilot Edition</span></h2></div>
+        <p class="origin">Francés · proa abierta · diseño exterior de Andreani</p>
+      </header>
+      <div class="gallery" data-gal data-name="Beneteau Flyer 8 SUNdeck">
+        <div class="frame bleed">
+          <div class="track">
+            <button class="slide" type="button"><img src="img/flyer-1.jpg" alt="Flyer 8 SUNdeck navegando con T-top (foto de la versión estándar)"></button>
+            <button class="slide" type="button"><img src="img/flyer-2.jpg" alt="Flyer 8 SUNdeck visto desde arriba: bañera y solárium (foto de la versión estándar)" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/flyer-3.jpg" alt="Flyer 8 SUNdeck de costado (foto de la versión estándar)" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/flyer-4.jpg" alt="Cabina del Flyer 8 SUNdeck con cama en V (foto de la versión estándar)" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/flyer-5.jpg" alt="Interior de la cabina del Flyer 8 SUNdeck con el WC (foto de la versión estándar)" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="dots" aria-hidden="true"></div>
+        <p class="gnote">Fotos del Flyer 8 SUNdeck en versión estándar. La <span class="nw">Pilot Edition</span> lleva el casco gris perla, detalles en negro y el <span class="nw">T-top</span> de serie.</p>
+      </div>
+      <div class="info">
+        <div class="price"><span class="label">Precio puesto en Almería</span><span class="big">≈ 125.000–135.000 €</span><span class="note">IVA incluido. Edición especial con <span class="nw">T-top</span> de serie (anuncio francés: 119.900 € + transporte).</span></div>
+        <dl class="specs">
+          <div><dt>Eslora</dt><dd>8,17 m</dd></div>
+          <div><dt>Manga</dt><dd>2,53 m</dd></div>
+          <div><dt>Motor</dt><dd>Fueraborda hasta 350 CV (lo habitual: Suzuki 300)</dd></div>
+          <div><dt>Techo</dt><dd><span class="nw">T-top</span> de fibra, estructura negra, de serie</dd></div>
+          <div><dt>Acabado</dt><dd>Casco gris perla, detalles en negro</dd></div>
+          <div><dt>Impuesto 12 %</dt><dd>En principio no (casco de 8 m o menos; a confirmar)</dd></div>
+        </dl>
+        <div class="svc ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg><div>
+          <span class="label">Servicio en Almería</span><span class="verdict">Sí · concesionario oficial</span>
+          <p>Marina Almería, distribuidor oficial Beneteau. C/ Rambla 3, El Pozo de los Frailes (Níjar). Pueden pedirlo: ahora no tienen ningún Flyer 8 en stock.</p>
+          <span class="tels"><span class="telrow"><a class="tel" href="tel:+34609476127"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>609 476 127</a><button class="copy" type="button" data-n="609 476 127" aria-label="Copiar el número 609 476 127">Copiar</button></span><span class="telrow"><a class="tel" href="tel:+34679035712"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>679 035 712</a><button class="copy" type="button" data-n="679 035 712" aria-label="Copiar el número 679 035 712">Copiar</button></span></span></div></div>
+        <p class="why">Deportivo y elegante, con el techo ya incluido, dos soláriums y una cabina con WC para la siesta. Es el que mejor equilibra precio y diseño, y tiene el concesionario a un paso.</p>
+        <div class="pc">
+          <div class="pro"><h3>A favor</h3><ul><li>Concesionario oficial en Almería</li><li><span class="nw">T-top</span> de serie</li><li>La mejor relación entre precio y diseño</li></ul></div>
+          <div class="con"><h3>En contra</h3><ul><li>De los más estrechos (2,53 m)</li><li>Hay que pedirlo: ahora no hay ninguno en stock</li></ul></div>
+        </div>
+        <a class="more" href="https://www.beneteau.com/es/flyer/flyer-8-sundeck-v2" target="_blank" rel="noopener">Web de Beneteau <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </article>
+
+    <!-- 2 · Saxdor -->
+    <article class="boat" id="saxdor" aria-labelledby="h-saxdor">
+      <header class="boat-head">
+        <span class="num" aria-hidden="true">02</span>
+        <div><p class="kicker">El más bonito</p><h2 id="h-saxdor">Saxdor 270 GTO con SkyTop</h2></div>
+        <p class="origin">Finlandés · walkaround deportivo · ganador de los Motor Boat Awards 2024 (sportsboat hasta 30 pies)</p>
+      </header>
+      <div class="gallery" data-gal data-name="Saxdor 270 GTO">
+        <div class="frame bleed">
+          <div class="track">
+            <button class="slide" type="button"><img src="img/saxdor-1.jpg" alt="Saxdor 270 GTO con techo navegando rápido" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/saxdor-popa.jpg" alt="Popa del Saxdor 270 GTO con un motor Mercury" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/saxdor-banera.jpg" alt="Bañera del Saxdor 270 GTO con la mesa de teca" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/saxdor-cabina.jpg" alt="Cabina del Saxdor 270 GTO con cama doble" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/saxdor-3.jpg" alt="Solárium de popa del Saxdor 270 GTO" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="dots" aria-hidden="true"></div>
+      </div>
+      <div class="info">
+        <div class="price"><span class="label">Precio todo incluido</span><span class="big">≈ 169.000 €</span><span class="note">Con 1 × Mercury V8 300, SkyTop y bien equipado, con IVA y el 12 % de matriculación. Tarifa oficial 2026/27 sin IVA: 86.000 € (V8 250) o 89.000 € (V8 300); SkyTop, 6.630 €.</span></div>
+        <dl class="specs">
+          <div><dt>Eslora</dt><dd>8,44 m</dd></div>
+          <div><dt>Manga</dt><dd>2,63 m</dd></div>
+          <div><dt>Motor</dt><dd>Fueraborda hasta 400 CV</dd></div>
+          <div><dt>Personas</dt><dd>7</dd></div>
+          <div><dt>Techo</dt><dd>SkyTop (incluido en el precio)</dd></div>
+          <div><dt>Impuesto 12 %</dt><dd>Sí, ya sumado</dd></div>
+        </dl>
+        <div class="svc warn"><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg><div>
+          <span class="label">Servicio en Almería</span><span class="verdict">Lejos · a unas 2,5 h</span>
+          <p>El distribuidor oficial del sur de España está en Marbella (Argo Yachting).</p></div></div>
+        <p class="why">El de diseño más moderno. Su casco de doble escalón lo hace rápido y de poco consumo, y ganó los Motor Boat Awards 2024 en su categoría.</p>
+        <div class="pc">
+          <div class="pro"><h3>A favor</h3><ul><li>Estética espectacular</li><li>Muy rápido y eficiente</li><li>Techo SkyTop precioso</li></ul></div>
+          <div class="con"><h3>En contra</h3><ul><li>Servicio en Marbella</li><li>Paga el 12 % de matriculación</li><li>Al límite del presupuesto</li></ul></div>
+        </div>
+        <a class="more" href="https://saxdoryachts.com/models/saxdor-270-gto/" target="_blank" rel="noopener">Web de Saxdor <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </article>
+
+    <!-- 3 · Quicksilver 905 Weekend -->
+    <article class="boat" id="activ" aria-labelledby="h-activ">
+      <header class="boat-head">
+        <span class="num" aria-hidden="true">03</span>
+        <div><p class="kicker">El más barco</p><h2 id="h-activ">Quicksilver Activ 905 Weekend</h2></div>
+        <p class="origin">Quicksilver, de Mercury · weekender con cabina para dormir</p>
+      </header>
+      <div class="gallery" data-gal data-name="Quicksilver Activ 905 Weekend">
+        <div class="frame bleed">
+          <div class="track">
+            <button class="slide" type="button"><img src="img/q905-1.jpg" alt="Quicksilver Activ 905 Weekend de costado, con el hard top" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/q905-4.jpg" alt="Cabina del Activ 905 Weekend con cama doble" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/q905-5.jpg" alt="Comedor bajo el hard top del Activ 905 Weekend" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/q905-2.jpg" alt="Activ 905 Weekend visto desde popa, con familia a bordo (versión con dos motores)" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="dots" aria-hidden="true"></div>
+        <p class="gnote">La última foto muestra la versión con dos motores; el precio es con uno.</p>
+      </div>
+      <div class="info">
+        <div class="price"><span class="label">Precio bien equipado</span><span class="big">≈ 172.000 €</span><span class="note">Base: 137.154 € IVA incluido con 250 CV (141.981 € con 300 CV). Los ≈ 172.000 € incluyen los packs Smart, Navigation y Electronics, la entrega y la matrícula.</span></div>
+        <dl class="specs">
+          <div><dt>Eslora</dt><dd>9,09 m (casco 7,99 m)</dd></div>
+          <div><dt>Manga</dt><dd>2,98 m</dd></div>
+          <div><dt>Motor</dt><dd>Fueraborda hasta 450 CV</dd></div>
+          <div><dt>Techo</dt><dd>Hard top de serie</dd></div>
+          <div><dt>Cabina</dt><dd>Cama doble y WC</dd></div>
+          <div><dt>Impuesto 12 %</dt><dd>No (casco de 7,99 m)</dd></div>
+        </dl>
+        <div class="svc ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg><div>
+          <span class="label">Servicio en Almería</span><span class="verdict">Sí · concesionario oficial</span>
+          <p>Almerinautic, concesionario oficial Quicksilver. Ctra. de Málaga 53, Almería.</p>
+          <span class="tels"><span class="telrow"><a class="tel" href="tel:+34671067142"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>671 067 142</a><button class="copy" type="button" data-n="671 067 142" aria-label="Copiar el número 671 067 142">Copiar</button></span></span></div></div>
+        <p class="why">El más grande de la lista y el único pensado para dormir a bordo: cabina con cama doble y WC, y el techo rígido ya viene de serie.</p>
+        <div class="pc">
+          <div class="pro"><h3>A favor</h3><ul><li>El más grande, con cabina para dormir</li><li>Hard top de serie</li><li>Concesionario en Almería</li></ul></div>
+          <div class="con"><h3>En contra</h3><ul><li>Estilo más crucero que deportivo</li><li>9 cm por encima de los 9 m</li><li>Con extras roza el tope</li></ul></div>
+        </div>
+        <a class="more" href="https://www.quicksilver-boats.com/es/es/activ-905-weekend/" target="_blank" rel="noopener">Web de Quicksilver <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </article>
+
+    <!-- 4 · Capelli -->
+    <article class="boat" id="alma" aria-labelledby="h-alma">
+      <header class="boat-head">
+        <span class="num" aria-hidden="true">04</span>
+        <div><p class="kicker">El que me mandaste</p><h2 id="h-alma">Capelli Alma 27</h2></div>
+        <p class="origin">Italiano · nuevo modelo 2026</p>
+      </header>
+      <div class="gallery" data-gal data-name="Capelli Alma 27">
+        <div class="frame bleed">
+          <div class="track">
+            <button class="slide" type="button"><img src="img/alma-1.jpg" alt="Capelli Alma 27 al atardecer" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/alma-2.jpg" alt="Capelli Alma 27 navegando" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/alma-4.jpg" alt="Capelli Alma 27 navegando junto a la costa" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/alma-3.jpg" alt="Capelli Alma 27 navegando al atardecer" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="dots" aria-hidden="true"></div>
+      </div>
+      <div class="info">
+        <div class="price"><span class="label">Precio con extras razonables</span><span class="big">≈ 165.000 €</span><span class="note">Pack con Suzuki DF350: 128.000 € + IVA (154.880 €); con radio, mesa de teca, toldo y lona, unos 164.500 €. Plotter y transporte desde Barcelona, aparte.</span></div>
+        <dl class="specs">
+          <div><dt>Eslora</dt><dd>8,68 m (casco 7,95 m)</dd></div>
+          <div><dt>Manga</dt><dd>2,54 m</dd></div>
+          <div><dt>Motor</dt><dd>Un fueraborda, hasta 350 CV</dd></div>
+          <div><dt>Techo</dt><dd>Hard top de fibra, de serie</dd></div>
+          <div><dt>Gasolina</dt><dd>390 L</dd></div>
+          <div><dt>Impuesto 12 %</dt><dd>No (casco de 7,95 m)</dd></div>
+        </dl>
+        <div class="svc no"><svg class="ico" aria-hidden="true"><use href="#i-no"/></svg><div>
+          <span class="label">Servicio en Almería</span><span class="verdict">No · sin servicio cerca</span>
+          <p>El importador es Movilmotors (Port Ginesta, Castelldefels, Barcelona). Tiene la red de servicios Suzuki, pero no hay ninguno verificado en Almería.</p></div></div>
+        <p class="why">Muy bonito, de líneas limpias y con la proa cuadrada para ganar espacio. Viene muy completo de serie: techo, WC, molinete, nevera y ducha.</p>
+        <div class="pc">
+          <div class="pro"><h3>A favor</h3><ul><li>Diseño italiano precioso</li><li>Muy completo de serie</li></ul></div>
+          <div class="con"><h3>En contra</h3><ul><li>Sin taller en Almería</li><li>Con más extras se pasa de 175.000 €</li></ul></div>
+        </div>
+        <a class="more" href="https://www.cantiericapelli.com/boats/alma-line/alma-27/" target="_blank" rel="noopener">Web de Capelli <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </article>
+
+    <!-- 5 · Cap Camarat -->
+    <article class="boat" id="camarat" aria-labelledby="h-camarat">
+      <header class="boat-head">
+        <span class="num" aria-hidden="true">05</span>
+        <div><p class="kicker">El walkaround clásico · el más económico</p><h2 id="h-camarat">Jeanneau Cap Camarat <span class="nw">7.5 WA</span></h2></div>
+        <p class="origin">Francés · walkaround · Serie 3</p>
+      </header>
+      <div class="gallery" data-gal data-name="Jeanneau Cap Camarat 7.5 WA">
+        <div class="frame bleed">
+          <div class="track">
+            <button class="slide" type="button"><img src="img/camarat-1.jpg" alt="Cap Camarat 7.5 WA con T-top" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/camarat-2.jpg" alt="Cap Camarat 7.5 WA navegando" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/camarat-3.jpg" alt="Cap Camarat 7.5 WA fondeado en una cala" loading="lazy"></button>
+            <button class="slide" type="button"><img src="img/camarat-4.jpg" alt="Cap Camarat 7.5 WA en la orilla" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="dots" aria-hidden="true"></div>
+      </div>
+      <div class="info">
+        <div class="price"><span class="label">Precio estimado</span><span class="big">≈ 105.000–125.000 €</span><span class="note">Estimación con 250–300 CV y <span class="nw">T-top</span>.</span></div>
+        <dl class="specs">
+          <div><dt>Eslora</dt><dd>7,37 m (algo menos de los 7,5 m pedidos)</dd></div>
+          <div><dt>Manga</dt><dd>2,51 m</dd></div>
+          <div><dt>Motor</dt><dd>Fueraborda, 200–300 CV</dd></div>
+          <div><dt>Tipo</dt><dd>Walkaround</dd></div>
+          <div><dt>Techo</dt><dd><span class="nw">T-top</span> opcional</dd></div>
+          <div><dt>Impuesto 12 %</dt><dd>No</dd></div>
+        </dl>
+        <div class="svc ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg><div>
+          <span class="label">Servicio en Almería</span><span class="verdict">Sí · concesionario Jeanneau</span>
+          <p>Sportnáutica Almería. Puerto deportivo de Aguadulce, local 3G.</p>
+          <span class="tels"><span class="telrow"><a class="tel" href="tel:+34950278279"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>950 27 82 79</a><button class="copy" type="button" data-n="950 27 82 79" aria-label="Copiar el número 950 27 82 79">Copiar</button></span></span></div></div>
+        <p class="why">Lleva 40 años siendo la referencia del walkaround: se pasea alrededor de la consola y es muy marinero. Es el más barato, pero también el más pequeño.</p>
+        <div class="pc">
+          <div class="pro"><h3>A favor</h3><ul><li>Muy marinero</li><li>El más barato</li><li>Concesionario en Aguadulce</li></ul></div>
+          <div class="con"><h3>En contra</h3><ul><li>El más pequeño</li><li>Queda corto de eslora</li></ul></div>
+        </div>
+        <a class="more" href="https://www.jeanneau.com/boats/powerboat/7-cap-camarat-walk-around/669-cap-camarat-7-5-wa" target="_blank" rel="noopener">Web de Jeanneau <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </article>
+  </div>
+
+  <section class="block" aria-labelledby="h-cmp">
+    <div class="sec-head"><h2 id="h-cmp">Comparativa rápida</h2><span class="label">Los cinco juntos</span></div>
+    <table class="cmp">
+      <thead><tr><th scope="col">Barco</th><th scope="col">Eslora</th><th scope="col">Precio aprox.</th><th scope="col">Techo</th><th scope="col">Impuesto 12 %</th><th scope="col">Servicio en Almería</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><span class="n">1</span>Flyer 8 SUNdeck <span class="nw">Pilot Edition</span></th><td data-l="Eslora">8,17 m</td><td class="pr" data-l="Precio aprox.">125.000–135.000 €</td><td data-l="Techo"><span class="nw">T-top</span> de serie</td><td data-l="Impuesto 12 %">A confirmar</td><td class="wide" data-l="Servicio en Almería"><span class="st s-ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>Sí, en Níjar</span></td></tr>
+        <tr><th scope="row"><span class="n">2</span>Saxdor 270 GTO</th><td data-l="Eslora">8,44 m</td><td class="pr" data-l="Precio aprox.">169.000 €</td><td data-l="Techo">SkyTop, incluido</td><td data-l="Impuesto 12 %">Sí, ya sumado</td><td class="wide" data-l="Servicio en Almería"><span class="st s-warn"><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg>Lejos, en Marbella</span></td></tr>
+        <tr><th scope="row"><span class="n">3</span>Activ 905 Weekend</th><td data-l="Eslora">9,09 m</td><td class="pr" data-l="Precio aprox.">172.000 €</td><td data-l="Techo">Hard top de serie</td><td data-l="Impuesto 12 %">No</td><td class="wide" data-l="Servicio en Almería"><span class="st s-ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>Sí, en Almería</span></td></tr>
+        <tr><th scope="row"><span class="n">4</span>Capelli Alma 27</th><td data-l="Eslora">8,68 m</td><td class="pr" data-l="Precio aprox.">165.000 €</td><td data-l="Techo">Hard top de serie</td><td data-l="Impuesto 12 %">No</td><td class="wide" data-l="Servicio en Almería"><span class="st s-no"><svg class="ico" aria-hidden="true"><use href="#i-no"/></svg>No, en Barcelona</span></td></tr>
+        <tr><th scope="row"><span class="n">5</span>Jeanneau Cap Camarat <span class="nw">7.5 WA</span></th><td data-l="Eslora">7,37 m</td><td class="pr" data-l="Precio aprox.">105.000–125.000 €</td><td data-l="Techo"><span class="nw">T-top</span> opcional</td><td data-l="Impuesto 12 %">No</td><td class="wide" data-l="Servicio en Almería"><span class="st s-ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>Sí, en Aguadulce</span></td></tr>
+      </tbody>
+    </table>
+    <aside class="notice"><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg><p><strong>Ojo con el impuesto de matriculación:</strong> los barcos de más de 8 m de casco pagan un 12 % extra. Ya está sumado en el Saxdor; el Quicksilver 905, el Capelli y el Cap Camarat no lo pagan; en el Flyer 8 hay que confirmarlo con el concesionario.</p></aside>
+  </section>
+
+  <section class="todo" aria-labelledby="h-todo">
+    <p class="label">El siguiente paso</p>
+    <h2 id="h-todo">Qué haría yo ahora</h2>
+    <ol>
+      <li><p>Llamar a Marina Almería y pedir presupuesto cerrado del Flyer 8 SUNdeck <span class="nw">Pilot Edition</span> con Suzuki 300, puesto en Almería, IVA incluido, y que confirmen por escrito si paga o no el 12 %.</p><span class="telrow"><a class="tel" href="tel:+34609476127"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>609 476 127</a><button class="copy" type="button" data-n="609 476 127" aria-label="Copiar el número 609 476 127">Copiar</button></span></li>
+      <li><p>Pedir lo mismo a Almerinautic del Activ 905 Weekend con 250 CV, para comparar.</p><span class="telrow"><a class="tel" href="tel:+34671067142"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>671 067 142</a><button class="copy" type="button" data-n="671 067 142" aria-label="Copiar el número 671 067 142">Copiar</button></span></li>
+      <li><p>Si te tira el Saxdor, preguntar a Argo Yachting si hacen el mantenimiento en Almería o hay que llevarlo a Marbella.</p></li>
+      <li><p>Probar los dos primeros en el agua antes de firmar.</p></li>
+    </ol>
+  </section>
+
+  <section class="block" aria-labelledby="h-over">
+    <div class="sec-head"><h2 id="h-over">Los que miré y se quedan fuera</h2></div>
+    <p class="intro-p">Dos se pasan de presupuesto y el tercero no tiene techo rígido.</p>
+    <div class="over">
+      <article>
+        <h3>Beneteau Flyer 9 SUNdeck</h3>
+        <div class="meta"><span>9,10 m</span><strong>180.000–199.000 €</strong><span>+ 12 % de matriculación</span></div>
+        <p>Solo hay con 2 motores. Marina Almería tiene uno en stock a <strong>199.000 €</strong> y la <span class="nw">Pilot Edition</span> a <strong>219.800 €</strong>.</p>
+      </article>
+      <article>
+        <h3>Jeanneau Cap Camarat 9.0 WA</h3>
+        <div class="meta"><strong>Más de 200.000 €</strong></div>
+        <p>Con dos motores. Es el hermano mayor del nº 5.</p>
+      </article>
+      <article>
+        <h3>Quicksilver Activ 875 Sundeck</h3>
+        <div class="meta"><strong class="neutral">Desde 109.699 €</strong></div>
+        <p>Buen precio, pero no tiene techo rígido: solo bimini.</p>
+      </article>
+    </div>
+  </section>
+
+  <p class="bye">Cualquier cosa me dices y lo miramos juntos. Un abrazo.</p>
+
+  <footer class="foot">
+    <p class="label">Nota sobre precios y fuentes</p>
+    <p>Precios de tarifas oficiales y anuncios de concesionarios consultados en diciembre de 2026; el precio final depende de motor y extras. Pide presupuesto cerrado con el mismo equipamiento.</p>
+    <p>Las fotos son de los fabricantes y de anuncios de concesionarios; las del Flyer 8 son de la versión estándar. Los enlaces de cada ficha llevan a la web oficial de cada marca.</p>
+  </footer>
+
+</div>
+</div>
+
+<a class="toidx" href="#indice" aria-label="Volver al índice de barcos"><svg aria-hidden="true"><use href="#i-up"/></svg>Índice</a>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+  <div class="lb-top">
+    <span class="lb-title" id="lb-title"></span>
+    <button class="lb-close" type="button"><svg aria-hidden="true"><use href="#i-x"/></svg>Cerrar</button>
+  </div>
+  <div class="lb-track" tabindex="-1"></div>
+  <div class="lb-bar">
+    <button class="lb-nav lb-prev" type="button" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+    <div class="lb-mid"><div class="lb-count" aria-live="polite"></div><div class="lb-cap"></div></div>
+    <button class="lb-nav lb-next" type="button" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function idx(t){ return Math.max(0, Math.round(t.scrollLeft / Math.max(1, t.clientWidth))); }
+  function go(t, i, smooth){
+    var left = i * t.clientWidth;
+    if (t.scrollTo) t.scrollTo({left:left, behavior:(smooth && !reduce) ? 'smooth' : 'auto'}); else t.scrollLeft = left;
+  }
+  function icon(id){ return '<svg aria-hidden="true"><use href="#'+id+'"/></svg>'; }
+
+  /* ---- Carruseles de cada ficha ---- */
+  var galleries = [];
+  document.querySelectorAll('[data-gal]').forEach(function(g){
+    var frame = g.querySelector('.frame'), t = g.querySelector('.track'), slides = t.children, n = slides.length;
+    var dots = g.querySelector('.dots'), name = g.getAttribute('data-name');
+    for (var i=0;i<n;i++){ dots.appendChild(document.createElement('i')); }
+    var count = document.createElement('span'); count.className = 'count'; frame.appendChild(count);
+    var prev = document.createElement('button'); prev.type='button'; prev.className='arrow prev'; prev.setAttribute('aria-label','Foto anterior de '+name); prev.innerHTML = icon('i-left');
+    var next = document.createElement('button'); next.type='button'; next.className='arrow next'; next.setAttribute('aria-label','Foto siguiente de '+name); next.innerHTML = icon('i-right');
+    frame.appendChild(prev); frame.appendChild(next);
+    var cur = -1;
+    function update(){
+      var k = Math.min(n-1, idx(t)); if (k === cur) return; cur = k;
+      count.innerHTML = icon('i-photos') + (k+1) + ' / ' + n;
+      Array.prototype.forEach.call(dots.children, function(d,j){ d.className = j===k ? 'on' : ''; });
+      prev.disabled = k===0; next.disabled = k===n-1;
+    }
+    var raf = 0;
+    t.addEventListener('scroll', function(){ if (!raf) raf = requestAnimationFrame(function(){ raf = 0; update(); }); }, {passive:true});
+    prev.addEventListener('click', function(){ go(t, Math.max(0, idx(t)-1), true); });
+    next.addEventListener('click', function(){ go(t, Math.min(n-1, idx(t)+1), true); });
+    Array.prototype.forEach.call(slides, function(s, i){
+      var im = s.querySelector('img');
+      s.setAttribute('aria-label', 'Ver en grande: ' + im.alt + ' (foto ' + (i+1) + ' de ' + n + ')');
+      s.addEventListener('click', function(){ openLb(gal, i, s); });
+    });
+    var gal = {track:t, slides:slides, name:name, n:n, sync:function(i){ go(t, i, false); update(); }, get cur(){ return cur; }};
+    galleries.push(gal);
+    update();
+  });
+
+  window.addEventListener('resize', function(){
+    galleries.forEach(function(g){ go(g.track, Math.max(0, g.cur), false); });
+  });
+
+  /* ---- Visor a pantalla completa ---- */
+  var lb = document.getElementById('lb'), lt = lb.querySelector('.lb-track'),
+      lTitle = lb.querySelector('.lb-title'), lCount = lb.querySelector('.lb-count'), lCap = lb.querySelector('.lb-cap'),
+      lPrev = lb.querySelector('.lb-prev'), lNext = lb.querySelector('.lb-next'), lClose = lb.querySelector('.lb-close');
+  var active = null, opener = null, lcur = 0, lraf = 0;
+
+  function lUpdate(){
+    if (!active) return;
+    var k = Math.min(active.n-1, idx(lt)); lcur = k;
+    lCount.textContent = (k+1) + ' / ' + active.n;
+    var im = lt.children[k] && lt.children[k].querySelector('img');
+    lCap.textContent = im ? im.alt : '';
+    lPrev.disabled = k===0; lNext.disabled = k===active.n-1;
+  }
+  function openLb(g, i, from){
+    active = g; opener = from;
+    lt.innerHTML = '';
+    Array.prototype.forEach.call(g.slides, function(s){
+      var src = s.querySelector('img');
+      var f = document.createElement('figure'); f.className = 'lb-slide';
+      var im = document.createElement('img'); im.src = src.currentSrc || src.src; im.alt = src.alt; im.decoding = 'async';
+      f.appendChild(im); lt.appendChild(f);
+    });
+    lTitle.textContent = g.name;
+    lb.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    go(lt, i, false); lUpdate();
+    requestAnimationFrame(function(){ go(lt, i, false); lUpdate(); });
+    lClose.focus({preventScroll:true});
+  }
+  function closeLb(){
+    if (!active) return;
+    var g = active, k = lcur;
+    lb.hidden = true; lt.innerHTML = ''; active = null;
+    document.documentElement.style.overflow = '';
+    g.sync(k);
+    if (opener) { var target = g.slides[k] || opener; target.focus({preventScroll:true}); }
+  }
+  lt.addEventListener('scroll', function(){ if (!lraf) lraf = requestAnimationFrame(function(){ lraf = 0; lUpdate(); }); }, {passive:true});
+  lPrev.addEventListener('click', function(){ go(lt, Math.max(0, lcur-1), true); });
+  lNext.addEventListener('click', function(){ go(lt, Math.min(active.n-1, lcur+1), true); });
+  lClose.addEventListener('click', closeLb);
+  /* Tocar el fondo negro (fuera de la foto) también cierra */
+  lt.addEventListener('click', function(e){ if (e.target.classList.contains('lb-slide')) closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if (!active) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); go(lt, Math.min(active.n-1, lcur+1), true); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); go(lt, Math.max(0, lcur-1), true); }
+    else if (e.key === 'Tab') {
+      var f = [lClose, lPrev, lNext].filter(function(b){ return !b.disabled; });
+      var at = f.indexOf(document.activeElement);
+      e.preventDefault();
+      f[(at + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }
+  });
+  window.addEventListener('resize', function(){ if (active) go(lt, lcur, false); });
+
+  /* ---- Copiar teléfonos ---- */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.copy'); if (!b) return;
+    var n = b.getAttribute('data-n'), a = b.previousElementSibling;
+    function show(t){ b.textContent = t; clearTimeout(b._t); b._t = setTimeout(function(){ b.textContent = 'Copiar'; }, 2000); }
+    function fallback(){
+      try { var r = document.createRange(); r.selectNodeContents(a); var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r); } catch(_){}
+      show('Seleccionado');
+    }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(n).then(function(){ show('Copiado'); }, fallback);
+      else fallback();
+    } catch(_) { fallback(); }
+  });
+
+  /* ---- Botón "Índice" flotante: aparece al pasar el índice ---- */
+  var toidx = document.querySelector('.toidx'), index = document.getElementById('indice');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ toidx.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0); });
+    }).observe(index);
+  }
+})();
+</script>
+
+</body>
+</html>
